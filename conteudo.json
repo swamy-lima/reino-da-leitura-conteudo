@@ -1,0 +1,464 @@
+{
+  "versao": 1,
+  "historias": [
+    {
+      "titulo": "A Princesa Lívia e a Limonada da Festa",
+      "paragrafos": [
+        "Para a festa do castelo, a princesa Lívia preparou uma jarra de limonada. Ela espremeu os limões, colocou água e mexeu o açúcar com a colher até ele sumir na água.",
+        "O cozinheiro mostrou outra jarra, com água e areia do jardim, só para comparar. Na jarra da areia, dava para ver os grãozinhos separados no fundo. Na limonada, não dava para separar o açúcar da água.",
+        "Lívia entendeu que algumas misturas se juntam tão bem que parecem uma coisa só, e outras continuam com as partes visíveis. Ela serviu a limonada geladinha e contou a descoberta para os convidados."
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que aconteceu com o açúcar quando Lívia mexeu a limonada?",
+          "alternativas": ["Ele sumiu na água, misturado.", "Ele virou pedrinhas no fundo da jarra.", "Ele mudou a cor da limonada para azul."],
+          "correta": 0,
+          "dica": "Lembre do que a colher fez com o açúcar.",
+          "explicacao": "O açúcar se misturou na água até sumir: não dava para separá-lo da limonada."
+        },
+        {
+          "pergunta": "Por que a jarra de água e areia era diferente da limonada?",
+          "alternativas": ["Porque a areia tinha gosto de limão.", "Porque dava para ver os grãozinhos de areia separados no fundo.", "Porque a jarra da areia era maior."],
+          "correta": 1,
+          "dica": "Pense no que os olhos conseguiam ver em cada jarra.",
+          "explicacao": "Na água com areia, as partes continuavam visíveis e separadas no fundo."
+        },
+        {
+          "pergunta": "O que Lívia aprendeu com as duas jarras?",
+          "alternativas": ["Que limonada só pode ser feita no verão.", "Que açúcar não deve ir em festa nenhuma.", "Que algumas misturas parecem uma coisa só e outras têm partes visíveis."],
+          "correta": 2,
+          "dica": "Compare a limonada com a água e areia.",
+          "explicacao": "Lívia aprendeu que há misturas que se juntam bem e outras com partes visíveis."
+        }
+      ]
+    },
+    {
+      "titulo": "A Princesa Flora e a Coruja do Jardim",
+      "paragrafos": [
+        "No jardim do castelo, a princesa Flora observava a natureza com um caderninho. Ela anotou: as flores crescem com o sol, as abelhas bebem o néctar das flores e os passarinhos comem sementinhas.",
+        "Uma noite, Flora viu uma coruja pousada na torre, de olhos bem abertos. A professora explicou que a coruja caça ratinhos no escuro, e os ratinhos comem grãos e sementinhas do campo.",
+        "Flora desenhou uma corrente no caderno: planta, ratinho e coruja, um servindo de alimento para o outro. Ela entendeu que, na natureza, os seres vivos dependem uns dos outros para viver."
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que Flora fazia com o caderninho no jardim?",
+          "alternativas": ["Ela anotava o que observava na natureza.", "Ela desenhava vestidos de festa.", "Ela escrevia cartas para a coruja."],
+          "correta": 0,
+          "dica": "Ela observava flores, abelhas e passarinhos.",
+          "explicacao": "Flora anotava no caderninho o que observava: flores, abelhas e passarinhos."
+        },
+        {
+          "pergunta": "Na corrente que Flora desenhou, quem come o ratinho?",
+          "alternativas": ["A abelha.", "A coruja.", "A flor."],
+          "correta": 1,
+          "dica": "Pense no animal de olhos abertos na torre.",
+          "explicacao": "A coruja caça ratinhos no escuro, então ela é quem come o ratinho."
+        },
+        {
+          "pergunta": "O que Flora entendeu no fim da história?",
+          "alternativas": ["Que corujas só aparecem em castelos.", "Que plantas não precisam do sol.", "Que os seres vivos dependem uns dos outros para viver."],
+          "correta": 2,
+          "dica": "Lembre da corrente: planta, ratinho e coruja.",
+          "explicacao": "Flora entendeu que os seres vivos dependem uns dos outros, como numa corrente de alimentos."
+        }
+      ]
+    },
+    {
+      "titulo": "A Princesa Íris e o Dia e a Noite",
+      "paragrafos": [
+        "A princesa Íris perguntou à professora por que o céu escurece toda noite. A professora pegou um globo, que é uma bolinha que representa a Terra, e uma lanterna para fazer o papel do Sol.",
+        "Ela acendeu a lanterna e girou o globo devagarinho. A parte virada para a luz ficou clarinha, como o dia. A parte de costas para a luz ficou escura, como a noite.",
+        "Íris percebeu que a Terra gira sem parar, como um pião bem lento. É esse giro que faz o dia e a noite se revezarem no castelo e em todos os lugares do mundo."
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Na experiência da professora, o que a lanterna representava?",
+          "alternativas": ["A Lua.", "O Sol.", "Uma estrela cadente."],
+          "correta": 1,
+          "dica": "A lanterna fazia o papel de quem ilumina a Terra.",
+          "explicacao": "A lanterna representava o Sol, iluminando uma parte do globo."
+        },
+        {
+          "pergunta": "Por que uma parte do globo ficou escura?",
+          "alternativas": ["Porque a lanterna quebrou.", "Porque o globo era preto de um lado.", "Porque aquela parte estava de costas para a luz."],
+          "correta": 2,
+          "dica": "Pense em qual lado recebia a luz da lanterna.",
+          "explicacao": "A parte de costas para a luz ficou escura, como acontece na noite."
+        },
+        {
+          "pergunta": "O que faz o dia e a noite se revezarem?",
+          "alternativas": ["O giro da Terra, como um pião bem lento.", "O Sol que apaga e acende todo dia.", "As nuvens que cobrem o castelo."],
+          "correta": 0,
+          "dica": "Lembre do que a professora fez com o globo.",
+          "explicacao": "É o giro da Terra que faz dia e noite se revezarem."
+        }
+      ]
+    },
+    {
+      "titulo": "A Princesa Serena e as Famílias que Chegaram",
+      "paragrafos": [
+        "No reino da princesa Serena, chegaram famílias de lugares bem diferentes: umas vieram de barco pelo rio, outras a cavalo pela estrada de terra, trazendo suas comidas, músicas e jeitos de falar.",
+        "Na feira do castelo, Serena provou um bolo de milho de uma família, ouviu uma cantiga de outra e aprendeu palavras novas. Cada família tinha trazido um pedacinho da sua terra de origem.",
+        "Serena percebeu que o reino ficou mais rico com tanta mistura de culturas. Ela mandou pintar na praça um desenho com todas as famílias juntas, para ninguém esquecer que o reino foi feito por muita gente diferente."
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Como as famílias chegaram ao reino de Serena?",
+          "alternativas": ["Todas vieram voando em balões.", "Umas de barco pelo rio e outras a cavalo pela estrada.", "Ninguém sabe como elas chegaram."],
+          "correta": 1,
+          "dica": "Lembre dos dois caminhos citados na história.",
+          "explicacao": "As famílias vieram de barco pelo rio e a cavalo pela estrada de terra."
+        },
+        {
+          "pergunta": "O que cada família trouxe da sua terra de origem?",
+          "alternativas": ["Comidas, músicas e jeitos de falar.", "Apenas malas vazias.", "Pedras para construir torres."],
+          "correta": 0,
+          "dica": "Pense no que Serena provou e ouviu na feira.",
+          "explicacao": "Cada família trouxe comidas, músicas e jeitos de falar da sua terra."
+        },
+        {
+          "pergunta": "Por que Serena mandou pintar o desenho na praça?",
+          "alternativas": ["Para esconder a parede velha da praça.", "Para mostrar que só uma família era importante.", "Para lembrar que o reino foi feito por muita gente diferente."],
+          "correta": 2,
+          "dica": "O desenho tinha todas as famílias juntas.",
+          "explicacao": "O desenho lembra que o reino foi feito por muita gente diferente, de muitas culturas."
+        }
+      ]
+    },
+    {
+      "titulo": "A Princesa Clara e a Torre Antiga",
+      "paragrafos": [
+        "A torre mais antiga do castelo tinha mais de cem anos. Nas paredes, havia desenhos feitos pelos avós dos avós de Clara, contando como era a vida no reino antigamente.",
+        "Um construtor quis derrubar a torre para fazer uma nova, toda brilhante. Clara ficou preocupada: se a torre caísse, as histórias desenhadas nas paredes sumiriam para sempre.",
+        "A princesa chamou os moradores e eles consertaram a torre com cuidado, mantendo os desenhos antigos. Clara aprendeu que cuidar das construções e objetos antigos é guardar a memória do povo."
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que havia nas paredes da torre antiga?",
+          "alternativas": ["Desenhos que contavam como era a vida antigamente.", "Listas de compras do castelo.", "Mapas de tesouro escondido."],
+          "correta": 0,
+          "dica": "Os desenhos foram feitos pelos avós dos avós de Clara.",
+          "explicacao": "Nas paredes havia desenhos antigos contando como era a vida no reino."
+        },
+        {
+          "pergunta": "Por que Clara não quis derrubar a torre?",
+          "alternativas": ["Porque ela tinha medo de altura.", "Porque as histórias das paredes sumiriam para sempre.", "Porque a torre era a casa da coruja."],
+          "correta": 1,
+          "dica": "Pense no que se perderia se a torre caísse.",
+          "explicacao": "Clara não quis derrubar porque os desenhos e histórias se perderiam para sempre."
+        },
+        {
+          "pergunta": "O que Clara aprendeu cuidando da torre?",
+          "alternativas": ["Que construções novas são sempre melhores.", "Que desenhos antigos devem ser apagados.", "Que cuidar do que é antigo é guardar a memória do povo."],
+          "correta": 2,
+          "dica": "Ela e os moradores consertaram a torre com cuidado.",
+          "explicacao": "Clara aprendeu que preservar o patrimônio antigo guarda a memória do povo."
+        }
+      ]
+    },
+    {
+      "titulo": "A Princesa Maya e o Mapa da Vila",
+      "paragrafos": [
+        "A princesa Maya desenhou um mapa da vila vista de cima, como se ela estivesse voando. No mapa, a escola ficava perto da praça, e a padaria ficava ao lado da ponte, do outro lado do rio.",
+        "Para ninguém se confundir, Maya fez uma legenda no cantinho do mapa: um quadradinho azul era o rio, uma casinha era a escola e uma árvore era a praça. Cada desenho tinha um significado.",
+        "Com o mapa na mão, as crianças da vila encontraram a biblioteca sem se perder. Maya entendeu que um mapa ajuda a gente a se localizar, usando pontos de referência conhecidos."
+      ],
+      "perguntas": [
+        {
+          "pergunta": "Como Maya desenhou a vila no mapa?",
+          "alternativas": ["Vista de cima, como se estivesse voando.", "Deitada no chão, olhando de lado.", "Copiando uma fotografia antiga."],
+          "correta": 0,
+          "dica": "Imagine olhar a vila do céu.",
+          "explicacao": "Maya desenhou a vila vista de cima, como num mapa de verdade."
+        },
+        {
+          "pergunta": "Para que servia a legenda no cantinho do mapa?",
+          "alternativas": ["Para enfeitar o mapa com desenhos bonitos.", "Para explicar o significado de cada desenho do mapa.", "Para esconder o caminho da biblioteca."],
+          "correta": 1,
+          "dica": "O quadradinho azul era o rio, a casinha era a escola...",
+          "explicacao": "A legenda explica o que cada desenho do mapa significa."
+        },
+        {
+          "pergunta": "Como as crianças encontraram a biblioteca?",
+          "alternativas": ["Seguindo o cheiro dos livros.", "Perguntando para cada morador da vila.", "Usando o mapa e os pontos de referência conhecidos."],
+          "correta": 2,
+          "dica": "A escola perto da praça e a padaria ao lado da ponte ajudaram.",
+          "explicacao": "As crianças usaram o mapa e pontos de referência, como a praça e a ponte, para se localizar."
+        }
+      ]
+    },
+    {
+      "titulo": "A Princesa Valentina e os Tesouros da Natureza",
+      "paragrafos": [
+        "No reino da princesa Valentina, havia um rio limpinho, uma mata com muitas árvores e uma horta que alimentava a vila. A professora chamava essas riquezas de recursos naturais, porque vêm da natureza.",
+        "Um dia, alguns moradores começaram a jogar lixo perto do rio e a cortar árvores sem plantar outras. A água ficou suja e os passarinhos foram embora da mata.",
+        "Valentina reuniu o povo e combinou novas regras: nada de lixo no rio e, para cada árvore cortada, duas plantadas. Em poucos meses, o rio voltou a ficar limpo e os passarinhos retornaram cantando."
+      ],
+      "perguntas": [
+        {
+          "pergunta": "O que são os recursos naturais da história?",
+          "alternativas": ["Joias guardadas no cofre do castelo.", "Riquezas que vêm da natureza, como o rio, a mata e a horta.", "Brinquedos feitos na oficina do reino."],
+          "correta": 1,
+          "dica": "Pense no rio, na mata e na horta.",
+          "explicacao": "Recursos naturais são riquezas da natureza, como água, árvores e alimentos da horta."
+        },
+        {
+          "pergunta": "O que aconteceu quando jogaram lixo no rio e cortaram árvores?",
+          "alternativas": ["A água ficou suja e os passarinhos foram embora.", "O rio ficou mais limpo e cheio de peixes.", "Nada mudou no reino."],
+          "correta": 0,
+          "dica": "Lembre do que a poluição fez com a água e com os pássaros.",
+          "explicacao": "A água ficou suja e os passarinhos foram embora da mata."
+        },
+        {
+          "pergunta": "Quais regras Valentina combinou com o povo?",
+          "alternativas": ["Fechar o rio para ninguém usar.", "Cortar todas as árvores de uma vez.", "Nada de lixo no rio e plantar duas árvores para cada uma cortada."],
+          "correta": 2,
+          "dica": "As regras cuidavam da água e da mata.",
+          "explicacao": "As regras eram não jogar lixo no rio e replantar as árvores cortadas."
+        }
+      ]
+    }
+  ],
+  "palavras": [
+    {
+      "palavra": "mistura",
+      "significado": "Mistura é quando juntamos duas ou mais coisas, como água e açúcar na limonada.",
+      "pergunta": {
+        "pergunta": "Qual frase usa a palavra MISTURA do jeito certo?",
+        "alternativas": ["A mistura de água e açúcar virou uma limonada gostosa.", "Ele guardou a mistura dentro do sapato.", "A mistura voou por cima da torre."],
+        "correta": 0,
+        "dica": "Mistura é juntar coisas diferentes.",
+        "explicacao": "Água e açúcar juntos formam uma mistura: a limonada."
+      }
+    },
+    {
+      "palavra": "habitat",
+      "significado": "Habitat é o lugar onde um ser vivo mora e encontra comida e abrigo, como a mata é o habitat da coruja.",
+      "pergunta": {
+        "pergunta": "Qual frase usa a palavra HABITAT do jeito certo?",
+        "alternativas": ["Ela comeu habitat no almoço.", "O rio é o habitat dos peixes.", "O habitat dele é azul e tem rodas."],
+        "correta": 1,
+        "dica": "Habitat é a morada de um ser vivo na natureza.",
+        "explicacao": "O rio é o lugar onde os peixes vivem: o habitat deles."
+      }
+    },
+    {
+      "palavra": "rotação",
+      "significado": "Rotação é o giro de alguma coisa em volta de si mesma, como o giro da Terra que faz o dia e a noite.",
+      "pergunta": {
+        "pergunta": "Qual frase usa a palavra ROTAÇÃO do jeito certo?",
+        "alternativas": ["A rotação da Terra faz o dia e a noite se revezarem.", "Ele bebeu um copo de rotação.", "A rotação dela mora na vila."],
+        "correta": 0,
+        "dica": "Rotação é girar em volta de si mesmo.",
+        "explicacao": "A Terra gira em volta de si mesma: esse giro é a rotação."
+      }
+    },
+    {
+      "palavra": "migração",
+      "significado": "Migração é quando pessoas ou animais se mudam de um lugar para outro para morar.",
+      "pergunta": {
+        "pergunta": "Qual frase usa a palavra MIGRAÇÃO do jeito certo?",
+        "alternativas": ["A migração dela quebrou e caiu no chão.", "Na migração, muitas famílias vieram morar no reino.", "Ele pintou a migração de verde."],
+        "correta": 1,
+        "dica": "Migração é mudar de lugar para morar.",
+        "explicacao": "Famílias que se mudam para outro lugar fazem uma migração."
+      }
+    },
+    {
+      "palavra": "patrimônio",
+      "significado": "Patrimônio é tudo de importante que um povo guarda e protege, como prédios antigos, festas e histórias.",
+      "pergunta": {
+        "pergunta": "Qual frase usa a palavra PATRIMÔNIO do jeito certo?",
+        "alternativas": ["Ele comeu patrimônio com feijão.", "O patrimônio voou para longe.", "A torre antiga é um patrimônio que o povo protege."],
+        "correta": 2,
+        "dica": "Patrimônio é o que o povo guarda com cuidado.",
+        "explicacao": "A torre antiga guarda a memória do povo: é um patrimônio."
+      }
+    },
+    {
+      "palavra": "legenda",
+      "significado": "Legenda é a explicação dos desenhos e símbolos de um mapa, geralmente num cantinho dele.",
+      "pergunta": {
+        "pergunta": "Qual frase usa a palavra LEGENDA do jeito certo?",
+        "alternativas": ["A legenda do mapa explica que o azul é o rio.", "Ela dormiu abraçada com a legenda.", "A legenda correu até a praça."],
+        "correta": 0,
+        "dica": "Legenda explica os símbolos do mapa.",
+        "explicacao": "A legenda mostra o significado de cada desenho do mapa."
+      }
+    },
+    {
+      "palavra": "recurso natural",
+      "significado": "Recurso natural é uma riqueza que vem da natureza e que usamos para viver, como a água, as árvores e o solo.",
+      "pergunta": {
+        "pergunta": "Qual frase usa RECURSO NATURAL do jeito certo?",
+        "alternativas": ["A água do rio é um recurso natural importante.", "Ele guardou o recurso natural na gaveta de meias.", "O recurso natural dela anda de bicicleta."],
+        "correta": 0,
+        "dica": "Recurso natural vem da natureza.",
+        "explicacao": "A água é um recurso natural: vem da natureza e usamos para viver."
+      }
+    }
+  ],
+  "problemasMatematica": [
+    [
+      {
+        "pergunta": "A princesa tem 12 morangos para repartir igualmente entre 3 amigas. Quantos morangos cada amiga recebe?",
+        "alternativas": ["3 morangos", "4 morangos", "6 morangos"],
+        "correta": 1,
+        "dica": "Dividir 12 em 3 grupos iguais: 4 + 4 + 4 = 12.",
+        "explicacao": "12 ÷ 3 = 4. Cada amiga recebe 4 morangos."
+      },
+      {
+        "pergunta": "Um bolo do castelo foi cortado em 4 pedaços iguais e a princesa comeu 1 pedaço. Que fração do bolo ela comeu?",
+        "alternativas": ["1/4 do bolo", "4/1 do bolo", "1/2 do bolo"],
+        "correta": 0,
+        "dica": "O número de baixo é o total de pedaços: 4.",
+        "explicacao": "Ela comeu 1 de 4 pedaços: 1/4 do bolo."
+      },
+      {
+        "pergunta": "A fita do vestido da princesa tem 2 metros. Quantos centímetros tem essa fita?",
+        "alternativas": ["20 centímetros", "200 centímetros", "2000 centímetros"],
+        "correta": 1,
+        "dica": "1 metro tem 100 centímetros.",
+        "explicacao": "2 x 100 = 200. A fita tem 200 centímetros."
+      }
+    ],
+    [
+      {
+        "pergunta": "Há 20 livros para guardar em 5 prateleiras, com a mesma quantidade em cada uma. Quantos livros vão em cada prateleira?",
+        "alternativas": ["4 livros", "5 livros", "10 livros"],
+        "correta": 0,
+        "dica": "Dividir 20 em 5 grupos iguais.",
+        "explicacao": "20 ÷ 5 = 4. Vão 4 livros em cada prateleira."
+      },
+      {
+        "pergunta": "Uma pizza foi dividida em 8 fatias iguais. As princesas comeram 3 fatias. Que fração da pizza foi comida?",
+        "alternativas": ["8/3 da pizza", "3/8 da pizza", "3/5 da pizza"],
+        "correta": 1,
+        "dica": "Comeram 3 de um total de 8 fatias.",
+        "explicacao": "Foram comidas 3 de 8 fatias: 3/8 da pizza."
+      },
+      {
+        "pergunta": "Um saco de farinha pesa 5 quilos. Quantos gramas pesa esse saco?",
+        "alternativas": ["500 gramas", "5000 gramas", "50 gramas"],
+        "correta": 1,
+        "dica": "1 quilo tem 1000 gramas.",
+        "explicacao": "5 x 1000 = 5000. O saco pesa 5000 gramas."
+      }
+    ],
+    [
+      {
+        "pergunta": "A rainha comprou 18 flores e quer fazer 6 buquês iguais. Quantas flores vão em cada buquê?",
+        "alternativas": ["2 flores", "3 flores", "4 flores"],
+        "correta": 1,
+        "dica": "Dividir 18 em 6 grupos iguais: pense na tabuada do 6.",
+        "explicacao": "18 ÷ 6 = 3. Vão 3 flores em cada buquê."
+      },
+      {
+        "pergunta": "De uma barra de chocolate com 6 quadradinhos iguais, a princesa comeu 2. Que fração ela comeu?",
+        "alternativas": ["2/6 da barra", "6/2 da barra", "2/4 da barra"],
+        "correta": 0,
+        "dica": "Ela comeu 2 de um total de 6 quadradinhos.",
+        "explicacao": "Ela comeu 2 de 6 quadradinhos: 2/6 da barra."
+      },
+      {
+        "pergunta": "Uma jarra tem 1 litro de suco. Quantos mililitros tem 1 litro?",
+        "alternativas": ["100 mililitros", "1000 mililitros", "10 mililitros"],
+        "correta": 1,
+        "dica": "1 litro enche 4 copos de 250 mililitros.",
+        "explicacao": "1 litro tem 1000 mililitros."
+      }
+    ],
+    [
+      {
+        "pergunta": "No castelo há 24 guardas que serão divididos em 4 turnos iguais. Quantos guardas ficam em cada turno?",
+        "alternativas": ["5 guardas", "6 guardas", "8 guardas"],
+        "correta": 1,
+        "dica": "Dividir 24 em 4 grupos iguais: tabuada do 4.",
+        "explicacao": "24 ÷ 4 = 6. Ficam 6 guardas em cada turno."
+      },
+      {
+        "pergunta": "Um jardim foi dividido em 3 partes iguais e 1 parte tem flores roxas. Que fração do jardim tem flores roxas?",
+        "alternativas": ["3/1 do jardim", "1/3 do jardim", "1/2 do jardim"],
+        "correta": 1,
+        "dica": "É 1 parte de um total de 3 partes.",
+        "explicacao": "Flores roxas ocupam 1 de 3 partes: 1/3 do jardim."
+      },
+      {
+        "pergunta": "A princesa andou 3 quilômetros até a vila. Quantos metros ela andou?",
+        "alternativas": ["300 metros", "3000 metros", "30 metros"],
+        "correta": 1,
+        "dica": "1 quilômetro tem 1000 metros.",
+        "explicacao": "3 x 1000 = 3000. Ela andou 3000 metros."
+      }
+    ],
+    [
+      {
+        "pergunta": "A princesa tem 35 estrelas de papel para colar em 5 páginas, a mesma quantidade em cada página. Quantas estrelas vão em cada página?",
+        "alternativas": ["6 estrelas", "7 estrelas", "8 estrelas"],
+        "correta": 1,
+        "dica": "Dividir 35 em 5 grupos: tabuada do 5.",
+        "explicacao": "35 ÷ 5 = 7. Vão 7 estrelas em cada página."
+      },
+      {
+        "pergunta": "Uma torta foi cortada em 2 metades iguais. A princesa comeu 1 metade. Que fração ela comeu?",
+        "alternativas": ["1/2 da torta", "2/1 da torta", "1/4 da torta"],
+        "correta": 0,
+        "dica": "Metade se escreve 1/2.",
+        "explicacao": "Ela comeu 1 de 2 metades: 1/2 da torta."
+      },
+      {
+        "pergunta": "Um copo tem 250 mililitros de leite. Quantos copos enchem uma jarra de 1 litro?",
+        "alternativas": ["2 copos", "4 copos", "5 copos"],
+        "correta": 1,
+        "dica": "250 + 250 + 250 + 250 = 1000 mililitros.",
+        "explicacao": "4 copos de 250 mililitros enchem 1 litro."
+      }
+    ],
+    [
+      {
+        "pergunta": "Há 42 crianças para formar 7 equipes iguais no torneio do castelo. Quantas crianças ficam em cada equipe?",
+        "alternativas": ["5 crianças", "6 crianças", "7 crianças"],
+        "correta": 1,
+        "dica": "Dividir 42 em 7 grupos: tabuada do 7.",
+        "explicacao": "42 ÷ 7 = 6. Ficam 6 crianças em cada equipe."
+      },
+      {
+        "pergunta": "De 10 balões da festa, 4 são rosas. Que fração dos balões é rosa?",
+        "alternativas": ["4/10 dos balões", "10/4 dos balões", "4/6 dos balões"],
+        "correta": 0,
+        "dica": "São 4 balões rosas de um total de 10.",
+        "explicacao": "Balões rosas são 4 de 10: 4/10 dos balões."
+      },
+      {
+        "pergunta": "A princesa comprou 2 quilos de maçãs e 500 gramas de uvas. Quantos gramas de fruta ela comprou ao todo?",
+        "alternativas": ["700 gramas", "2500 gramas", "5200 gramas"],
+        "correta": 1,
+        "dica": "2 quilos são 2000 gramas. Depois some 500.",
+        "explicacao": "2000 + 500 = 2500. Ela comprou 2500 gramas de fruta."
+      }
+    ],
+    [
+      {
+        "pergunta": "A biblioteca recebeu 56 livros novos para repartir igualmente entre 8 turmas. Quantos livros cada turma recebe?",
+        "alternativas": ["6 livros", "7 livros", "8 livros"],
+        "correta": 1,
+        "dica": "Dividir 56 em 8 grupos: tabuada do 8.",
+        "explicacao": "56 ÷ 8 = 7. Cada turma recebe 7 livros."
+      },
+      {
+        "pergunta": "Um bolo foi dividido em 6 pedaços iguais e sobraram 5 pedaços. Que fração do bolo sobrou?",
+        "alternativas": ["5/6 do bolo", "6/5 do bolo", "1/6 do bolo"],
+        "correta": 0,
+        "dica": "Sobraram 5 de um total de 6 pedaços.",
+        "explicacao": "Sobraram 5 de 6 pedaços: 5/6 do bolo."
+      },
+      {
+        "pergunta": "Uma régua tem 30 centímetros. Quantas réguas são necessárias para medir 1 metro e meio?",
+        "alternativas": ["3 réguas", "5 réguas", "10 réguas"],
+        "correta": 1,
+        "dica": "1 metro e meio são 150 centímetros. Divida por 30.",
+        "explicacao": "150 ÷ 30 = 5. São necessárias 5 réguas."
+      }
+    ]
+  ]
+}
